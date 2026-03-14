@@ -1,0 +1,17 @@
+{
+  "name": "healthcare-ecosystem",
+  "version": "1.0.0",
+  "description": "AI-Powered Healthcare Ecosystem Platform",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev:frontend\" \"npm run dev:backend\"",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && npm run dev",
+    "build:frontend": "cd frontend && npm run build",
+    "build:backend": "tsc --project backend/tsconfig.json",
+    "setup": "npm install && cd frontend && npm install && cd ../backend && npm install && cd ../ai-ml && pip install -r requirements.txt"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
